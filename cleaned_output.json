@@ -1,0 +1,66 @@
+[
+  {
+    "title": "Introduction to Machine Learning",
+    "content": "Machine learning is a subset of artificial intelligence that enables computers to learn from data.It has applications in various fields including healthcare, finance, and technology.",
+    "author": "John Doe",
+    "category": "Technology",
+    "url": "https://example.com/ml-intro",
+    "published_date": "2024-01-15T10:30:00"
+  },
+  {
+    "title": "The Future of AI & Robotics",
+    "content": "Artificial intelligence and robotics are transforming industries. From autonomous vehicles to smart assistants, the future looks promising. 'Innovation' is the key to success.",
+    "author": "Jane Smith",
+    "category": "AI",
+    "url": "https://example.com/ai-robotics",
+    "published_date": "2024-02-15T00:00:00"
+  },
+  {
+    "title": "Python Data Analysis — Complete Guide",
+    "content": "Python is a powerful language for data analysis. Libraries like pandas, numpy, and matplotlib make it easy to work with data. \"Data is the new oil\" they say.",
+    "author": "Charlie Brown",
+    "category": "Programming",
+    "url": "https://example.com/python-analysis",
+    "published_date": "2024-05-01T09:00:00"
+  },
+  {
+    "title": "Cybersecurity Threats & Solutions",
+    "content": "In today's digital world, cybersecurity is more important than ever. Organizations must protect sensitive data from various threats including malware, phishing, and ransomware attacks. Implementing strong security measures is essential.",
+    "author": "Eve Anderson",
+    "category": "Security",
+    "url": "https://example.com/cybersecurity",
+    "published_date": "2024-06-20T16:30:00"
+  },
+  {
+    "title": "Internet of Things (IoT) Applications",
+    "content": "IoT devices are connecting our world like never before. From smart homes to industrial automation, the possibilities are endless. Sensors collect data that can be analyzed for insights. Security and privacy remain important concerns that need to be addressed.",
+    "author": "Henry Wilson",
+    "category": "IoT",
+    "url": "https://example.com/iot-apps",
+    "published_date": "2024-09-10T00:00:00"
+  },
+  {
+    "title": "DevOps Culture & Practices",
+    "content": "DevOps combines development and operations to improve collaboration and productivity. Continuous integration and continuous deployment (CI/CD) are core practices. Automation tools help streamline workflows.",
+    "author": "Ivy Chen",
+    "category": "DevOps",
+    "url": "https://example.com/devops",
+    "published_date": "2024-10-10T00:00:00"
+  },
+  {
+    "title": "Microservices Architecture",
+    "content": "Microservices break down applications into smaller, independent services. Each service can be developed, deployed, and scaled independently. This approach offers flexibility but adds complexity in terms of service communication and data consistency.",
+    "author": "",
+    "category": "Architecture",
+    "url": "https://example.com/microservices",
+    "published_date": "2024-11-20T08:30:00"
+  },
+  {
+    "title": "API Design Best Practices — RESTful APIs",
+    "content": "Designing good APIs is an art and a science. Use proper HTTP methods, status codes, and versioning.Documentation is key to adoption.",
+    "author": "Karen Martinez",
+    "category": "API",
+    "url": "https://example.com/api-design",
+    "published_date": "2024-12-01T14:00:00"
+  }
+]

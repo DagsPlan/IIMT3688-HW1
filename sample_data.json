@@ -1,0 +1,119 @@
+[
+  {
+    "title": "  Introduction to Machine Learning   ",
+    "content": "Machine learning is a subset of artificial intelligence&nbsp;that enables computers to learn from data.&lt;br&gt;It has applications in various fields including healthcare, finance, and technology.   ",
+    "url": "https://example.com/ml-intro",
+    "published_date": "2024-01-15T10:30:00",
+    "author": "John Doe  ",
+    "category": "Technology"
+  },
+  {
+    "title": "The Future of AI &amp; Robotics",
+    "content": "Artificial intelligence and robotics are transforming industries.&nbsp;&nbsp;From autonomous vehicles to smart assistants, the future looks promising. &#x27;Innovation&#x27; is the key to success.",
+    "url": "http://example.com/ai-robotics",
+    "published_date": "15-02-2024",
+    "author": "Jane Smith",
+    "category": "AI"
+  },
+  {
+    "title": "",
+    "content": "This article discusses various aspects of data science and analytics. Big data is revolutionizing business decision-making processes.",
+    "url": "https://example.com/data-science",
+    "published_date": "2024/03/20 14:45:00",
+    "author": "Bob Johnson"
+  },
+  {
+    "title": "Web Scraping Best Practices",
+    "content": "   Learn how to scrape websites ethically and efficiently.&lt;p&gt;Always respect robots.txt and rate limits.&lt;/p&gt;Use proper headers and handle errors gracefully.   ",
+    "url": "not-a-valid-url",
+    "published_date": "2024-04-10",
+    "author": "Alice Williams  ",
+    "category": "Web Dev"
+  },
+  {
+    "title": "Python Data Analysis &mdash; Complete Guide",
+    "content": "Python is a powerful language for data analysis. Libraries like pandas, numpy, and matplotlib make it easy to work with data. &quot;Data is the new oil&quot; they say.",
+    "url": "https://example.com/python-analysis",
+    "published_date": "2024-05-01T09:00:00Z",
+    "author": "Charlie Brown",
+    "category": "Programming"
+  },
+  {
+    "title": "Cloud Computing Trends 2024  ",
+    "content": "   ",
+    "url": "https://example.com/cloud-trends",
+    "published_date": "May 15, 2024",
+    "author": "Diana Prince",
+    "category": "Cloud"
+  },
+  {
+    "title": "Cybersecurity Threats &amp; Solutions",
+    "content": "In today's digital world, cybersecurity is more important than ever. Organizations must protect sensitive data from various threats including malware, phishing, and ransomware attacks. Implementing strong security measures is essential.",
+    "url": "https://example.com/cybersecurity",
+    "published_date": "2024-06-20T16:30:00+00:00",
+    "author": "Eve Anderson",
+    "category": "Security"
+  },
+  {
+    "title": "Mobile App Development Tips &amp; Tricks",
+    "content": "Developing mobile apps requires careful planning and execution.&nbsp;Consider user experience, performance, and platform-specific guidelines.&lt;br/&gt;Test thoroughly before release.",
+    "url": "ftp://example.com/mobile-dev",
+    "published_date": "20-07-2024 10:00",
+    "author": "Frank Miller  ",
+    "category": "Mobile"
+  },
+  {
+    "title": "Blockchain Technology Explained",
+    "url": "https://example.com/blockchain",
+    "published_date": "2024-08-05T12:00:00",
+    "author": "Grace Lee",
+    "category": "Blockchain"
+  },
+  {
+    "title": "Internet of Things (IoT) Applications   ",
+    "content": "IoT devices are connecting our world like never before. From smart homes to industrial automation, the possibilities are endless. Sensors collect data that can be analyzed for insights. Security and privacy remain important concerns that need to be addressed.",
+    "url": "https://example.com/iot-apps",
+    "published_date": "2024-09-10",
+    "author": "Henry Wilson",
+    "category": "IoT"
+  },
+  {
+    "title": "DevOps Culture &amp; Practices",
+    "content": "DevOps combines development and operations to improve collaboration and productivity. Continuous integration and continuous deployment (CI/CD) are core practices. Automation tools help streamline workflows.",
+    "url": "https://example.com/devops",
+    "published_date": "10/10/2024",
+    "author": "Ivy Chen  ",
+    "category": "DevOps"
+  },
+  {
+    "title": "Database Design Principles",
+    "content": "Good database design is crucial for application performance.&nbsp;Normalization reduces redundancy while denormalization can improve query speed.&lt;br&gt;Choose the right database type for your needs.",
+    "url": "https://example.com/database-design",
+    "author": "Jack Thompson",
+    "category": "Databases"
+  },
+  {
+    "title": "Microservices Architecture",
+    "content": "Microservices break down applications into smaller, independent services. Each service can be developed, deployed, and scaled independently. This approach offers flexibility but adds complexity in terms of service communication and data consistency.",
+    "url": "https://example.com/microservices",
+    "published_date": "2024-11-20T08:30:00",
+    "author": "",
+    "category": "Architecture"
+  },
+  {
+    "title": "API Design Best Practices &mdash; RESTful APIs",
+    "content": "   Designing good APIs is an art and a science.&nbsp;&nbsp;Use proper HTTP methods, status codes, and versioning.&lt;/br&gt;Documentation is key to adoption.   ",
+    "url": "https://example.com/api-design",
+    "published_date": "2024-12-01T14:00:00Z",
+    "author": "Karen Martinez",
+    "category": "API"
+  },
+  {
+    "title": "Quantum Computing Basics",
+    "content": "Q",
+    "url": "https://example.com/quantum",
+    "published_date": "2024-12-15",
+    "author": "Leo Garcia",
+    "category": "Quantum"
+  }
+]
